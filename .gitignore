@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.db
+*.db.*
+*.sqlite
+*.sqlite3
+*.bak_*
+pathology.db
+pathology.db.bak*
+*.log
